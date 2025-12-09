@@ -1,0 +1,10 @@
+{
+    "products": {
+        "101": {
+            "name": "engine_bold",
+            "price": 200.0,
+            "quantity": 2
+        }
+    },
+    "transactions": []
+}
